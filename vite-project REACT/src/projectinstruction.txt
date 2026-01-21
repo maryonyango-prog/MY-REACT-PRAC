@@ -1,0 +1,16 @@
+steps;
+create a folder inside src(source);TributeProject
+design;<React developer>
+-lego ; take small pieces and organise them into one piece..(ideas)
+tribute page;
+app;holds everything
+    -header componet
+        title;name
+        description;small info about
+    -main section
+        -image section
+        -info section   
+            -history
+            -facts
+
+create folder structure;
